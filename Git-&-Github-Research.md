@@ -7,4 +7,8 @@ Git is simple to use, has a small environmental impact, and performs really quic
 * git push : Pushes the local changes to remote.
 * git pull : It updates the local repository with the latest changes.
 
---- more commands to be placed here as the project progress.
+## --- What is Github?
+
+Github is a online code hosting platform that uses Git. It allows users easily control the version changes and collaborate any time.
+
+With user friendly interface and advance tools like copilot, it offers a good experience to the developers.
