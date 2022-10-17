@@ -1,9 +1,37 @@
 ## Definition
+
 Saving articles, blog posts, movies, and other web content to read later is becoming increasingly important as more and more information is consumed digitally.
 
-In this draft requirements page, I collected information from the web and elicitate them accordingly. Similar apps like Pocket, Instapaper, etc. investigated and user feedback was evaluated. Benchmark set and 
+In this draft requirements page, I collected information from the web and elicitate them accordingly. Similar apps like Pocket, Instapaper, etc. were investigated and user feedback was evaluated. 
 
-Persona Urmilla ...
+For benchmarking and collecting & elicitating customer reviews G2 website was used.
 
-https://www.g2.com/products/pocket/reviews#survey-response-4579002
+[G2 Pocket Benchmark](https://www.g2.com/products/pocket/reviews#survey-response-4579002)
+
+## Drafts Requirements
+
+1. Users can save any articles, videos, blog posts basically any contents from the web by using this app.
+
+2. Contents can be saved under files that is created by users which highlighting the topic.
+
+3. Users can created public and private files. Public files can be accessed by anyone and can be shared with anyone.
+
+4. Contents can be categorized by labels which is ease the sharing process.
+
+5. Contents can be filtered, sorted and searched.
+
+6. Contents can be rated by user and its followers.
+
+7. Top rated contents will be higlighted.
+
+8. Contents that is not opened to be reminded to users.
+
+9. Contents can be reminded to users.
+
+10. Contents can be easily visualized.
+
+11. Notes can be taken in any content.
+
+
+
 
