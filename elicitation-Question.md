@@ -1,6 +1,8 @@
-Which platforms were used to collect information?
+Who will you use this system?
 
-How do you share contents students & friends ?
+Which platforms will be used to collect information?
+
+How do you share contents  ?
 
 How do you highlight the important points on contents?
 
