@@ -1,0 +1,1 @@
+Urmilla K. is a designer whom following certain pages in in Instagram, Pinterest, Twitter etc. She collects all sources and articles about design and her hobies, news etc. She also writing a blog and wants to share his findings with her friends. Also, she sometimes gives lectures in the University. So she wants to take some notes in the links that she finds and rate & label them.
