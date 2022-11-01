@@ -24,7 +24,7 @@ For benchmarking and collecting & elicitating customer reviews G2 website was us
 
 6. Contents can be rated by user and its followers.
 
-7. Top rated contents will be higlighted.
+7. Top rated contents will be highlighted.
 
 8. Contents that is not opened to be reminded to users.
 
@@ -36,7 +36,7 @@ For benchmarking and collecting & elicitating customer reviews G2 website was us
 
 12. Contents can be shared publicly in an open space with labels.
 
-Non functional requirements to be placed here ---> technical ?
+Non-functional requirements to be placed here ---> technical?
 
-Go action by action to define functional ones and arrange them. ( Will be fitting the user story from Urmilla )
+Go action by action to define functional ones and arrange them. ( Will be fitting the user story from Urmilla ) They need to be verifiable
 
