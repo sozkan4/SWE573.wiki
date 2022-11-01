@@ -12,17 +12,17 @@ For benchmarking and collecting & elicitating customer reviews G2 website was us
 
 ## What is content ? be more specific ! 
 
-1. Users shall be able to copy any web content by copying its url. ( Share link )
+1. Users shall be able to copy any web content by copying its url. ( Share link ) terminology needed for content explain the pack first !
 
 2. Contents can be saved under files that is created by users with description. 
 
 3. Users can created public and private files. Public files can be accessed by anyone and can be shared with anyone.
 
-4. Contents can be categorized by labels which is ease the sharing process.
+4. Contents ( pack ) can be categorized by labels which is ease the sharing process.
 
-5. Contents can be filtered, sorted and searched.
+5. Contents ( pack ) can be filtered, sorted and searched.
 
-6. Contents can be rated by user and its followers.
+6. Contents ( pack goes on ) can be rated by user and its followers.
 
 7. Top rated contents will be highlighted.
 
@@ -32,9 +32,9 @@ For benchmarking and collecting & elicitating customer reviews G2 website was us
 
 10. Contents can be easily visualized. BE MORE CLEAR!!! Not a functional req. not specific???
 
-11. Notes can be taken in any content.
+11. Users shall take notes on videos, etc. created component. 
 
-12. Contents can be shared publicly in an open space with labels.
+12. Contents can be shared publicly in an open space with labels. 
 
 Non-functional requirements to be placed here ---> technical?
 
