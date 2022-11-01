@@ -10,9 +10,11 @@ For benchmarking and collecting & elicitating customer reviews G2 website was us
 
 ## Drafts Requirements
 
-1. Users can save any articles, videos, blog posts basically any contents from the web by using this app.
+## What is content ? be more specific ! 
 
-2. Contents can be saved under files that is created by users which highlighting the topic.
+1. Users shall be able to copy any web content by copying its url. ( Share link )
+
+2. Contents can be saved under files that is created by users with description. 
 
 3. Users can created public and private files. Public files can be accessed by anyone and can be shared with anyone.
 
