@@ -34,5 +34,5 @@ For benchmarking and collecting & elicitating customer reviews G2 website was us
 
 12. Contents can be shared publicly in an open space with labels.
 
-
+Non functional requirements to be placed here ---> technical ?
 
