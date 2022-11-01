@@ -28,7 +28,7 @@ For benchmarking and collecting & elicitating customer reviews G2 website was us
 
 9. Contents can be reminded to users.
 
-10. Contents can be easily visualized.
+10. Contents can be easily visualized. BE MORE CLEAR!!! Not a functional req. not specific???
 
 11. Notes can be taken in any content.
 
