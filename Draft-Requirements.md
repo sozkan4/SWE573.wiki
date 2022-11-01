@@ -38,3 +38,5 @@ For benchmarking and collecting & elicitating customer reviews G2 website was us
 
 Non functional requirements to be placed here ---> technical ?
 
+Go action by action to define functional ones and arrange them. ( Will be fitting the user story from Urmilla )
+
