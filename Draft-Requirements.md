@@ -32,6 +32,7 @@ For benchmarking and collecting & elicitating customer reviews G2 website was us
 
 11. Notes can be taken in any content.
 
+12. Contents can be shared publicly in an open space with labels.
 
 
 
