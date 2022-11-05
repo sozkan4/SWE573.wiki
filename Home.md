@@ -1,4 +1,4 @@
-Welcome to the SWE573 wiki!
+Welcome to the SWE573 term project - InfOPack! wiki!
 
 Index for the topics as given below;
 
