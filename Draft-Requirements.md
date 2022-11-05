@@ -8,6 +8,18 @@ For benchmarking and collecting & elicitating customer reviews G2 website was us
 
 [G2 Pocket Benchmark](https://www.g2.com/products/pocket/reviews#survey-response-4579002)
 
+Elicitation Questions
+
+* Who will you use this system?
+
+* Which platforms will be used to collect information?
+
+* How do you share contents  ?
+
+* How do you highlight the important points on contents?
+
+* How do you group contents?
+
 ## Drafts Requirements
 
 ## What is content ? be more specific ! 
