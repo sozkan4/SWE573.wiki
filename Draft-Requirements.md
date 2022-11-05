@@ -10,15 +10,16 @@ For benchmarking and collecting & elicitating customer reviews G2 website was us
 
 Elicitation Questions
 
-* Who will you use this system?
+* Which websites and/or applications do you use on a  daily basis?
 
-* Which platforms will be used to collect information?
+* Why do you use these websites and/or applications?
 
-* How do you share contents  ?
+* How do you share this experience with your social network?
 
-* How do you highlight the important points on contents?
+* Do you feel distracted while running between these websites/applications?
 
-* How do you group contents?
+* How do you save the information that you want to share and/or remember/read later?
+
 
 ## Drafts Requirements
 
