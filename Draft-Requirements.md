@@ -20,10 +20,15 @@ Elicitation Questions
 
 * How do you save the information that you want to share and/or remember/read later?
 
+_TERMINOLOGY:_
+
+_- Pack: Any web articles, videos, tweets that users faced during browsing._
+
+_- Space: Public platform that can be created by users and viewed and contributed by the public. _
+
 
 ## Drafts Requirements
 
-## What is content ? be more specific ! 
 
 1. Users shall be able to copy any web content by copying its url. ( Share link ) terminology needed for content explain the pack first !
 
