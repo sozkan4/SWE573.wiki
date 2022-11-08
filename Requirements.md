@@ -70,7 +70,7 @@ _- Space: Public platform that can be created by users and viewed and contribute
 
 * Users should be able to see images that defines packs.
 
-Pack & Space Requirements### 
+### Pack & Space Requirements
 
 * Users should be able to take notes on packs.
 
