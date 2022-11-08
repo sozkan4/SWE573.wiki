@@ -68,4 +68,17 @@ _- Space: Public platform that can be created by users and viewed and contribute
 
 * Packs can be shared publicly in an open space with definitions
 
+* Users should be able to create public or private spaces for a specific topic. ( please look terminology table ) .
+
+* Users should be able to post packs to public or private spaces.
+
+* Space roles can be differentiated as admin / or user.
+
+* Space creators shall be admins.
+
+* Admins can change space settings . ( Max number of users, private or public, topic definition)
+
+* Users should be able to contribute to the public spaces without any permission granted.
+
+
 
