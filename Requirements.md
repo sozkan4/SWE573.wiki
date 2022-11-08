@@ -20,6 +20,9 @@ Elicitation Questions
 
 * How do you save the information that you want to share and/or remember/read later?
 
+* How do you categorize the information that you gathered from these websites / applications?
+
+
 _TERMINOLOGY:_
 
 _- Pack: Any web articles, videos, or tweets that users faced during browsing._
