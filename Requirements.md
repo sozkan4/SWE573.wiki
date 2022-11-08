@@ -32,6 +32,8 @@ _- Space: Public platform that can be created by users and viewed and contribute
 
 ## Drafts Requirements
 
+### Login Requirements
+
 * Users should be able to register to the system with an email address and password.
 
 * Users should be able to login to the system with registered email address and password.
@@ -39,6 +41,8 @@ _- Space: Public platform that can be created by users and viewed and contribute
 * Users shall be able to logout from the system.
 
 * Users shall be able to change login credentials.
+
+### Post Requirements
 
 * Users shall be able to create a new pack (Any web articles, videos, or tweets that users faced during browsing) from the web pages he/she visits. 
 
@@ -54,6 +58,8 @@ _- Space: Public platform that can be created by users and viewed and contribute
 
 * Users shall be able to categorize packs.
 
+### Feed Requirements
+
 * Users should be able to filter, sort and search packs.
 
 * Users should be able to rate packs and see the rating information.
@@ -63,6 +69,8 @@ _- Space: Public platform that can be created by users and viewed and contribute
 * Packs should be able to reminded to users.
 
 * Users should be able to see images that defines packs.
+
+Pack & Space Requirements### 
 
 * Users should be able to take notes on packs.
 
@@ -80,5 +88,8 @@ _- Space: Public platform that can be created by users and viewed and contribute
 
 * Users should be able to contribute to the public spaces without any permission granted.
 
+### System Requirements
 
-# ID & categorization should be added to requirements
+The system shall work on web.
+The system shall provide securty in the database for user informations ( Mail ID, phone number, User name and password, private pack informaitons )
+
