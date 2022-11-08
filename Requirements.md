@@ -29,40 +29,40 @@ _- Space: Public platform that can be created by users and viewed and contribute
 
 ## Drafts Requirements
 
-* 1. Users should be able to register to the system with an email address and password.
+* Users should be able to register to the system with an email address and password.
 
-* 1. Users should be able to login to the system with registered email address and password.
+* Users should be able to login to the system with registered email address and password.
 
-* 1. Users shall be able to logout from the system.
+* Users shall be able to logout from the system.
 
-* 1. Users shall be able to change login credentials.
+* Users shall be able to change login credentials.
 
-* 1. Users shall be able to create a new pack (Any web articles, videos, or tweets that users faced during browsing) from the web pages he/she visits. 
+* Users shall be able to create a new pack (Any web articles, videos, or tweets that users faced during browsing) from the web pages he/she visits. 
 
-* 1. User shall be able to give a description with the text format of the pack while creating them.
+* User shall be able to give a description with the text format of the pack while creating them.
 
-* 1. The packs shall be saved under files that are created by users with descriptions. 
+* The packs shall be saved under files that are created by users with descriptions. 
 
-* 1. Users should be able to create public and private packs. 
+* Users should be able to create public and private packs. 
 
-* 1. Public packs shall be accessed by anyone and can be shared with anyone.
+* Public packs shall be accessed by anyone and can be shared with anyone.
 
-* 1. Users should be able to tag packs with specific comments.
+* Users should be able to tag packs with specific comments.
 
-* 1. Users shall be able to categorize packs.
+* Users shall be able to categorize packs.
 
-* 1. Users should be able to filter, sort and search packs.
+* Users should be able to filter, sort and search packs.
 
-* 1. Users should be able to rate packs and see the rating information.
+* Users should be able to rate packs and see the rating information.
 
-* 1. Users should be able to see top rated packs from his pack collection.
+* Users should be able to see top rated packs from his pack collection.
 
-* 1. Packs should be able to reminded to users.
+* Packs should be able to reminded to users.
 
-* 1. Users should be able to see images that defines packs.
+* Users should be able to see images that defines packs.
 
-* 1. Users should be able to take notes on packs.
+* Users should be able to take notes on packs.
 
-* 1. Packs can be shared publicly in an open space with definitions
+* Packs can be shared publicly in an open space with definitions
 
 
