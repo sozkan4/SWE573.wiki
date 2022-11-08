@@ -22,21 +22,25 @@ Elicitation Questions
 
 _TERMINOLOGY:_
 
-_- Pack: Any web articles, videos, tweets that users faced during browsing._
+_- Pack: Any web articles, videos, or tweets that users faced during browsing._
 
-_- Space: Public platform that can be created by users and viewed and contributed by the public. _
+_- Space: Public platform that can be created by users and viewed and contributed by all users. _
 
 
 ## Drafts Requirements
 
 
-1. Users shall be able to copy any web content by copying its url. ( Share link ) terminology needed for content explain the pack first !
+1. Users shall be able to create a new pack (Any web articles, videos, or tweets that users faced during browsing) from the web pages he/she visits. 
 
-2. Contents can be saved under files that is created by users with description. 
+2. User shall be able to give a description with the text format of the pack while creating them.
 
-3. Users can created public and private files. Public files can be accessed by anyone and can be shared with anyone.
+2. The packs shall be saved under files that are created by users with descriptions. 
 
-4. Contents ( pack ) can be categorized by labels which is ease the sharing process.
+3. Users can create public and private packs. Public packs shall be accessed by anyone and can be shared with anyone.
+
+5. Users shall tag packs with specific comments.
+
+4. Users shall be able to categorize packs by labels.
 
 5. Contents ( pack ) can be filtered, sorted and searched.
 
