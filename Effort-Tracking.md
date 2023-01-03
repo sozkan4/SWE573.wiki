@@ -45,3 +45,7 @@
 **Task:** Create Django Project and create admin page
 **Duration:** 4 hours with tutorial reading
 **Type of Work:** Task & Search
+
+**Task:** Work on Django MVT structure
+**Duration:** 2 hours with tutorial reading
+**Type of Work:** Research
