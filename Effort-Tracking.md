@@ -39,3 +39,9 @@
 **Task:** Starting Django Project & Learning VS Code Basics
 **Duration:** 2 hours
 **Type of Work:** Task
+
+# 4th week
+
+**Task:** Create Django Project and create admin page
+**Duration:** 4 hours with tutorial reading
+**Type of Work:** Task & Search
